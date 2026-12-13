@@ -1,0 +1,6 @@
+{
+  "name": "TravelMate",
+  "description": "Commercial holiday and destination booking platform for curated getaways, transparent trip pricing, and itinerary management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
